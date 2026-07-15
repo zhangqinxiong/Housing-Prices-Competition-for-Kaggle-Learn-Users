@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.output/
+output/*.png
+output/*.csv
+!output/submission_stacking.csv
